@@ -1,0 +1,6 @@
+const readline = require('readline-sync');
+
+let phrase = readline.question("What is one of your favorite phrases?");
+let index = readline.questionInt("Please enter an index Number.");
+let character = phrase[index];
+console.log("The character at that index is:" + character);
