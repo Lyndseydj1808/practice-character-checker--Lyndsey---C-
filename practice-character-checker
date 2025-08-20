@@ -1,6 +1,6 @@
 const readline = require('readline-sync');
 
-let phrase = readline.question("What is one of your favorite phrases?");
-let index = readline.questionInt("Please enter an index Number.");
-let character = phrase[index];
-console.log("The character at that index is:" + character);
+let phrase = readline.question("What is one of your favorite phrases?");//prompts user for phrase
+let index = readline.questionInt("Please enter an index Number.");//prompts user for index number
+let character = phrase[index];//uses bracket notation to access the character
+console.log("The character at that index is:" + character);//prints the character
